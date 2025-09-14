@@ -1,0 +1,16 @@
+What is LSTM?
+LSTM stands for Long Short-Term Memory.
+It is a special type of Recurrent Neural Network (RNN) designed to learn from sequences of data (like time series, text, or sensor readings).
+
+Why LSTM?
+Standard RNNs struggle to remember information over long sequences (the "vanishing gradient problem").
+LSTMs solve this by using a special structure called "memory cells" that can keep information for long periods.
+
+How does LSTM work?
+An LSTM cell has:
+- Cell state: The memory of the cell.
+- Hidden state: The output at each time step.
+- Gates: Structures that control the flow of information:
+- Forget gate: Decides what information to throw away.
+- Input gate: Decides what new information to store.
+- Output gate: Decides what to output.
